@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Milano - Kids Favorites</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Heroicons (for icons) -->
+    <script src="https://unpkg.com/@heroicons/vue@1.0.5"></script>
+
+    <style>
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-black">
+    <!-- Top Banner -->
+    <div class="bg-slate-700 text-white text-center py-2 text-sm">
+      Free Shipping for all order over $99
+    </div>
+
+    <!-- Navigation -->
+    <nav class="flex items-center justify-between px-6 py-4 border-b">
+      <!-- Logo -->
+      <div class="text-2xl font-bold">milano</div>
+
+      <!-- Navigation Links -->
+      <ul class="hidden md:flex gap-6 text-sm font-medium">
+        <li><a href="#" class="hover:text-gray-600">Home</a></li>
+        <li><a href="#" class="hover:text-gray-600">Shop ▾</a></li>
+        <li><a href="#" class="hover:text-gray-600">Products ▾</a></li>
+        <li><a href="#" class="hover:text-gray-600">Pages ▾</a></li>
+        <li><a href="#" class="hover:text-gray-600">Blog ▾</a></li>
+        <li><a href="#" class="text-blue-600 font-semibold">Buy Theme!</a></li>
+      </ul>
+
+      <!-- Icons -->
+      <div class="flex items-center gap-4 text-lg relative">
+        <button class="hover:text-gray-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5"
+            viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round"
+              d="M21 21l-4.35-4.35m1.8-5.4a7.2 7.2 0 11-14.4 0 7.2 7.2 0 0114.4 0z" /></svg>
+        </button>
+        <button class="hover:text-gray-600">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.5"
+            viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round"
+              d="M16 14a4 4 0 01-8 0m8 0a4 4 0 00-8 0m8 0v1a4 4 0 01-8 0v-1m8 0H8" /></svg>
+        </button>
+        <div class="relative">
+          <svg class="w-5 h-5 hover:text-gray-600" fill="none" stroke="currentColor"
+            stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3 8.25a6.75 6.75 0 0113.5 0v.375a2.25 2.25 0 00.75 1.687L21 14.25l-6.75 6.75-6.75-6.75 3.75-3.75A2.25 2.25 0 0010.5 8.25V7.5A6.75 6.75 0 013 8.25z" /></svg>
+          <span
+            class="absolute -top-2 -right-2 bg-red-500 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+        </div>
+        <div class="relative">
+          <svg class="w-5 h-5 hover:text-gray-600" fill="none" stroke="currentColor"
+            stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round"
+              stroke-linejoin="round"
+              d="M3 3h2l.4 2M7 13h10l4-8H5.4m1.6 10a2 2 0 100 4 2 2 0 000-4zm10 0a2 2 0 100 4 2 2 0 000-4z" /></svg>
+          <span
+            class="absolute -top-2 -right-2 bg-red-500 text-white text-xs w-4 h-4 rounded-full flex items-center justify-center">0</span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-[#c5a882] rounded-xl mx-6 mt-6 px-6 py-12 relative overflow-hidden">
+      <div class="flex flex-col lg:flex-row items-center justify-between gap-8">
+        <!-- Text Section -->
+        <div class="max-w-md z-10 text-left">
+          <p class="uppercase text-xs tracking-wider mb-2">Just In</p>
+          <h1 class="text-5xl font-extrabold mb-6">Kids’ Favorites</h1>
+          <a href="#"
+            class="inline-block text-black border border-black px-6 py-2 rounded-full text-sm font-medium bg-white hover:bg-black hover:text-white transition">
+            Shop Collection
+          </a>
+        </div>
+
+        <!-- Image -->
+        <div>
+          <img
+            src="./Images/baby_s2.jpg"
+            alt="Kids Fashion" class="max-h-[500px] object-cover rounded-lg" />
+        </div>
+      </div>
+
+      <!-- Carousel Controls -->
+      <button
+        class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white w-10 h-10 rounded-full shadow text-xl flex items-center justify-center">
+        ‹
+      </button>
+      <button
+        class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white w-10 h-10 rounded-full shadow text-xl flex items-center justify-center">
+        ›
+      </button>
+    </section>
+  </body>
+</html>
